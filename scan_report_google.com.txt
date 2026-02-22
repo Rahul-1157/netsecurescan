@@ -1,0 +1,7 @@
+NetSecureScan Report
+========================================
+Target: google.com
+Scan Time: 2026-02-22 19:45:01.820563
+
+Port 21 | Service: ftp
+Port 80 | Service: http
